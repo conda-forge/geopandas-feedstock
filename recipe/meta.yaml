@@ -1,4 +1,4 @@
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 
 package:
   name: geopandas
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/geopandas/geopandas/releases/download/v{{ version }}/geopandas-{{ version }}.tar.gz
-  sha256: 72425b0dec1b77122b1e00f72c2b3b91f320cf0331ae236d37e26865e8808628
+  sha256: 777f8925eae4c6203e9757ad8bdc45c3aba54a8ca1fcb61e9a977a55547bd38c
   patches:
     # pyproj and pyogrio are intentionally excluded from geopandas-base, as they
     # are large and not strictly required
